@@ -17,10 +17,11 @@ const AvatarWithBadge = ({name, src, isOnline, isGroup = false, size="w-9 h-9", 
   return (
     <div className='relative shrink-0 '>
         <Avatar className={size}>
-            <AvatarImage src={avatar} />
-            <AvatarFallback className={`bg-primary/10 text-primary font-semibold, ${className}` }>
+            {src ? <AvatarImage src={avatar} /> : <AvatarFallback className={`bg-white text-primary font-semibold , ${className}` }>
             {name?.charAt(0)}
-            </AvatarFallback>
+            </AvatarFallback>}
+            
+            
         </Avatar>
 
         {isOnline && !isGroup &&(

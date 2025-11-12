@@ -3,7 +3,7 @@ import { isUserOnline } from '@/lib/helper'
 import Logo from './logo'
 import { PROTECTED_ROUTES } from '@/routes/routes'
 import { Button } from './ui/button'
-import { icons, Moon, Sun } from 'lucide-react'
+import { Moon, Sun } from 'lucide-react'
 import { useTheme } from './theme-provider'
 import {} from "@/components/ui/dropdown-menu"
 import {
@@ -12,21 +12,17 @@ import {
   DropdownMenuGroup,
   DropdownMenuItem,
   DropdownMenuLabel,
-  DropdownMenuPortal,
+
   DropdownMenuSeparator,
-  DropdownMenuSub,
-  DropdownMenuSubContent,
-  DropdownMenuSubTrigger,
   DropdownMenuTrigger
 } from '@/components/ui/dropdown-menu'
 import AvatarWithBadge from './avatar-with-badge'
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
+import { Avatar } from '@/components/ui/avatar'
 
 
 const AsideBar = () => {
     const {user, logout} = useAuth() 
     const {theme, setTheme} = useTheme()
-    console.log(theme)
 
     const isOnline = isUserOnline(user?._id)
   return (
